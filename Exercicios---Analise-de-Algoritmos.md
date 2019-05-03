@@ -72,15 +72,22 @@ f(n) = 1 + 1
 ### **11 Problema** 
 Desenvolva o pseudocódigo do algoritmo SOMA_VETOR, que realiza a soma de todos os elementos de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
+**R:**
+
 ### **12 Problema**
-Desenvolva o pseudocódigo do algoritmo CONTAGEM_IMPARES, que realiza a contagem de números impares de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo. 
+Desenvolva o pseudocódigo do algoritmo CONTAGEM_IMPARES, que realiza a contagem de números impares de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
+
+**R:**
 
 ### **13 Problema**
 Desenvolva o pseudocódigo do algoritmo SOMA_MAT RIZ, que realiza a soma de todos os elementos de uma matriz. O algoritmo recebe a matriz M e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
+**R:**
+
 ### **14 Problema**
 Desenvolva o pseudocódigo do algoritmo BUSCA MAT RIZ, que identifica posição x e y de um elemento em uma matriz. O algoritmo recebe a matriz M e o valor V e tem como saída a posição x e y. Identifique a sua função de complexidade de tempo.
 
+**R:**
 
 ### **15 Problema**
 O que é o processo da análise assintótica? Crie um exemplo.
