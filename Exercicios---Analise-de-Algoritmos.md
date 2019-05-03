@@ -68,7 +68,6 @@ f(n) = 1 * 1 + 1 * 1
 f(n) = 1 + 1 
 **f(n) = 2**	
 
-
 ### **11 Problema** 
 Desenvolva o pseudocódigo do algoritmo SOMA_VETOR, que realiza a soma de todos os elementos de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
