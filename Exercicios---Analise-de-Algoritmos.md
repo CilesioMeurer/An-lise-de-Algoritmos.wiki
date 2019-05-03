@@ -71,7 +71,7 @@ Desenvolva o pseudocódigo do algoritmo SOMA_VETOR, que realiza a soma de todos 
 
 **R:**
 Algoritmo Soma_Vetor
-
+ V ← inteiro[n]
 
 ### **12 Problema**
 Desenvolva o pseudocódigo do algoritmo CONTAGEM_IMPARES, que realiza a contagem de números impares de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
