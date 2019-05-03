@@ -1,4 +1,4 @@
-# Análise de Algoritmos
+1. 1. 1. # Análise de Algoritmos
 
 ## Lista de Exercícios
 
@@ -56,16 +56,27 @@ Desenvolva o pseudocódigo do algoritmo SOMA, que realiza a soma de dois número
 
 **R:** 
 ``Algoritimo Soma
+
 var N1, N2, resultado;
+
 Inicio
+
     N1 = 1
+
     N2 = 1
+
     resultado = N1 + N2
+
     Retorna resultado
+
 FIM
+
 f(n) = N1* 1 + N2* 1 
+
 f(n) = 1 * 1 + 1 * 1 
+
 f(n) = 1 + 1 
+
 **f(n) = 2**``	
 
 ### **11 Problema** 
