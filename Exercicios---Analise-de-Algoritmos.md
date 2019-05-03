@@ -90,25 +90,48 @@ O que é o processo da análise assintótica? Crie um exemplo.
 ### **16 Problema** 
 Qual é o processo da análise assintótica? Crie um exemplo.
 
+**R:**
 
 ### **17 Problema** 
 O que é a notação assintótica?
 
+**R:**
+
 ### **18 Problema**
+
+
+**R:**
 
 ### **19 Problema**
 
+
+**R:**
+
 ### **20 Problema** 
 
+
+**R:**
+
 ### **21 Problema**
+
+
+**R:**
 
 ### **22 Problema**
 
 
+**R:**
+
 ### **23 Problema**
 
+
+**R:**
 
 ### **24 Problema** 
 
 
+**R:**
+
 ### **25 Problema**
+
+**R:**
