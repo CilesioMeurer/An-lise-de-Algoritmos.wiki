@@ -24,7 +24,7 @@ A medida de tempo de um algoritmo é realizada através de qual informação? O 
 ### **4 Problema**
 Na análise de algoritmos, qual é o valor da base da função logarítmica e exponencial? Por que é escolhido este valor?
 
-**R:**
+**R:** O valor da base é 2, que é escolhido porque são as possíveis variações de um binário.
 
 ### **5 Problema**
 O que é complexidade de tempo?
@@ -94,21 +94,21 @@ Qual é o processo da análise assintótica? Crie um exemplo.
 ### **17 Problema** 
 O que é a notação assintótica?
 
-18 Problema 
+### **18 Problema **
 
-19 Problema 
+### **19 Problema **
 
-20 Problema 
+### **20 Problema** 
 
-21 Problema 
+### **21 Problema **
 
-22 Problema 
-
-
-23 Problema 
+### **22 Problema **
 
 
-24 Problema 
+### **23 Problema **
 
 
-25 Problema 
+### **24 Problema** 
+
+
+### **25 Problema **
