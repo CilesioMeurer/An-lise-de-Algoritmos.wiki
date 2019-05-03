@@ -56,14 +56,10 @@ Desenvolva o pseudocódigo do algoritmo SOMA, que realiza a soma de dois número
 
 **R:** 
 ``
- Algoritimo Soma
- var N1, N2, resultado;
- Inicio
-    N1 = 1
-    N2 = 1
-    resultado = N1 + N2
-    Retorna resultado
- FIM
+Algoritmo Soma
+ Resultado ← N1 + N2;
+ retorna Resultado
+
  f(n) = N1* 1 + N2* 1 
  f(n) = 1 * 1 + 1 * 1 
  f(n) = 1 + 1 
@@ -74,21 +70,28 @@ Desenvolva o pseudocódigo do algoritmo SOMA, que realiza a soma de dois número
 Desenvolva o pseudocódigo do algoritmo SOMA_VETOR, que realiza a soma de todos os elementos de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
 **R:**
+Algoritmo Soma_Vetor
+
 
 ### **12 Problema**
 Desenvolva o pseudocódigo do algoritmo CONTAGEM_IMPARES, que realiza a contagem de números impares de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
 **R:**
+Algoritmo Contagem_Impares
+
 
 ### **13 Problema**
-Desenvolva o pseudocódigo do algoritmo SOMA_MAT RIZ, que realiza a soma de todos os elementos de uma matriz. O algoritmo recebe a matriz M e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
+Desenvolva o pseudocódigo do algoritmo SOMA_MATRIZ, que realiza a soma de todos os elementos de uma matriz. O algoritmo recebe a matriz M e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
 **R:**
+Algoritmo Soma_Matriz
+
 
 ### **14 Problema**
-Desenvolva o pseudocódigo do algoritmo BUSCA MAT RIZ, que identifica posição x e y de um elemento em uma matriz. O algoritmo recebe a matriz M e o valor V e tem como saída a posição x e y. Identifique a sua função de complexidade de tempo.
+Desenvolva o pseudocódigo do algoritmo BUSCA MATRIZ, que identifica posição x e y de um elemento em uma matriz. O algoritmo recebe a matriz M e o valor V e tem como saída a posição x e y. Identifique a sua função de complexidade de tempo.
 
 **R:**
+Algoritmo Busca_Matriz
 
 ### **15 Problema**
 O que é o processo da análise assintótica? Crie um exemplo.
@@ -152,3 +155,5 @@ H F(n) = 3logn
 Identifique o O-Grande dos algoritmos desenvolvidos nos Problemas 10 até 14.
 
 **R:**
+
+
