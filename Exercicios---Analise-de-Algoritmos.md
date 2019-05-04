@@ -121,12 +121,19 @@ Busca_Matriz(M, V)
 ### **15 Problema**
 O que é o processo da análise assintótica? Crie um exemplo.
 
-**R:** É um processo que busca compreender o tempo de execução para entradas grandes
+**R:** É um processo que busca compreender o tempo de execução para entradas grandes.
 
 ### **16 Problema** 
 Qual é o processo da análise assintótica? Crie um exemplo.
 
 **R:**
+
+![image](https://user-images.githubusercontent.com/37191196/57135221-01cd0b80-6d7f-11e9-9f8c-42be12261a1a.png)
+1- Ele define a variável f(n)
+1- Depois identificar o componente de maior ordem.
+3- 6n³
+4- Ignorar os coeficientes.
+5- n³
 
 ### **17 Problema** 
 O que é a notação assintótica?
@@ -191,5 +198,24 @@ Passe a notação O-grande e o-pequeno as funções abaixo:
 Identifique o O-Grande dos algoritmos desenvolvidos nos Problemas 10 até 14.
 
 **R:**
+~~~~
+* Problema 10
+f(n)=2 
+Big oh = 1 
 
+* Problema 11
+f(n) = 3n+3 
+Big Oh = n 
 
+* Problema 12
+f(n) = 4n+3 
+Big oh = n 
+
+* Problema 13
+f(n) = 3n² + 2n + 3 
+Big oh = n² 
+
+* Problema 14
+f(n) = 4n² + 2n + 2 
+Big oh = n²
+~~~~
