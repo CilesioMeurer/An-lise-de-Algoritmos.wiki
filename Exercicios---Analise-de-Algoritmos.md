@@ -150,6 +150,17 @@ Passe a notação O-grande e o-pequeno as funções abaixo:
 
 **R:**
 
+| N° | Big-Oh | Little-Oh |
+|:--:|:------:|:---------:|
+|  1 |    n   |   nlogn   |
+|  2 |    1   |     n     |
+|  3 |    n²  |    2n³    |
+|  4 |  nlogn |     n²    |
+|  5 |    n!  |    3n²!   |
+|  6 |    n³  |   2<sup>n</sup>|
+|  7 |   5<sup>n</sup> |     n!    |
+|  8 |  logn  |     n     |
+
 ### **25 Problema**
 Identifique o O-Grande dos algoritmos desenvolvidos nos Problemas 10 até 14.
 
