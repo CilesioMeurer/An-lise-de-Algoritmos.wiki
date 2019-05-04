@@ -55,16 +55,14 @@ Qual é o valor de uma operação primitiva de um algoritmo?
 Desenvolva o pseudocódigo do algoritmo SOMA, que realiza a soma de dois números inteiros recebidos por parâmetro e tem como saída a resultado da operação. Identifique a sua função de complexidade de tempo.
 
 **R:** 
-``
-Algoritmo Soma
+``Algoritmo Soma
  Resultado ← N1 + N2;
  retorna Resultado
 
  f(n) = N1* 1 + N2* 1 
  f(n) = 1 * 1 + 1 * 1 
  f(n) = 1 + 1 
- **f(n) = 2**
-``	
+ **f(n) = 2**``	
 
 ### **11 Problema** 
 Desenvolva o pseudocódigo do algoritmo SOMA_VETOR, que realiza a soma de todos os elementos de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
