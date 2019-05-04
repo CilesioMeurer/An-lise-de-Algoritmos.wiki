@@ -129,12 +129,13 @@ Qual é o processo da análise assintótica? Crie um exemplo.
 **R:**
 
 ![image](https://user-images.githubusercontent.com/37191196/57135221-01cd0b80-6d7f-11e9-9f8c-42be12261a1a.png)
+~~~~
 1- Ele define a variável f(n)
 1- Depois identificar o componente de maior ordem.
 3- 6n³
 4- Ignorar os coeficientes.
 5- n³
-
+~~~~
 ### **17 Problema** 
 O que é a notação assintótica?
 
