@@ -130,7 +130,7 @@ O que é a notação o-pequeno ou Little-Oh?
 ### **22 Problema**
 Qual é a definição formal da notação O-pequeno?
 
-**R:** Onde R+ é o conjunto dos reais não negativos.
+**R:** f(n) = o(g(n)) onde f(n) > Kg(n) (K é uma constante qualquer).
 
 ### **23 Problema**
 Crie um gráfico explicando a notação o-pequeno.
