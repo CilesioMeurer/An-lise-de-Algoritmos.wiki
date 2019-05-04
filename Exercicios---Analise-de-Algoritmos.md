@@ -1,4 +1,4 @@
-1. 1. 1. # Análise de Algoritmos
+# Análise de Algoritmos
 
 ## Lista de Exercícios
 
@@ -55,42 +55,68 @@ Qual é o valor de uma operação primitiva de um algoritmo?
 Desenvolva o pseudocódigo do algoritmo SOMA, que realiza a soma de dois números inteiros recebidos por parâmetro e tem como saída a resultado da operação. Identifique a sua função de complexidade de tempo.
 
 **R:** 
-* `Algoritmo Soma`
- * `Resultado ← N1 + N2;`
- * `retorna Resultado`
-
-
- * `f(n) = N1* 1 + N2* 1 `
- * `f(n) = 1 * 1 + 1 * 1 `
- * `f(n) = 1 + 1 `
- * `**f(n) = 2**`
+~~~~
+ Algoritmo Soma
+ Soma ← N1 + N2;
+ retorna Soma
+~~~~
 
 ### **11 Problema** 
 Desenvolva o pseudocódigo do algoritmo SOMA_VETOR, que realiza a soma de todos os elementos de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
 **R:**
-Algoritmo Soma_Vetor
- V ← inteiro[n]
+~~~~
+Algoritmo Soma_Vetor (V)
+ Total ← 0
+  Para I ← 1 Até N
+      Total ← Total + V[I]
+    retorna total
+~~~~
 
 ### **12 Problema**
 Desenvolva o pseudocódigo do algoritmo CONTAGEM_IMPARES, que realiza a contagem de números impares de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
 **R:**
+~~~~
 Algoritmo Contagem_Impares
+Contagem_Impares (V)
+	Impares← 0
+	Para I ← 1 Até N
+		SE V[I] % 2 != 0 Então
+			Impares ← Impares + 1
+	Retorna Impares
+~~~~
 
 
 ### **13 Problema**
 Desenvolva o pseudocódigo do algoritmo SOMA_MATRIZ, que realiza a soma de todos os elementos de uma matriz. O algoritmo recebe a matriz M e tem como saída o resultado. Identifique a sua função de complexidade de tempo.
 
 **R:**
+~~~~
 Algoritmo Soma_Matriz
-
+Soma_Matriz (M)
+	Soma ← 0
+	Para I ← 1 Até N
+		Para J ← 1 Até N
+			Soma ← Soma + M[I][J]
+	Retorna Soma
+~~~~
 
 ### **14 Problema**
 Desenvolva o pseudocódigo do algoritmo BUSCA MATRIZ, que identifica posição x e y de um elemento em uma matriz. O algoritmo recebe a matriz M e o valor V e tem como saída a posição x e y. Identifique a sua função de complexidade de tempo.
 
 **R:**
+~~~~
 Algoritmo Busca_Matriz
+Busca_Matriz(M, V)
+	Pos ← [2]
+	Para I ← 1 Até N
+		Para J ← 1 ATÉ N
+			Se M[I][J] = V Então
+				Pos[0] ← I
+				Pos[1] ← M
+	Retorna Pos
+~~~~
 
 ### **15 Problema**
 O que é o processo da análise assintótica? Crie um exemplo.
