@@ -9,7 +9,7 @@ abaixo.
 ###  **1 Problema**
 Quais são as duas características mais comuns para analisar algoritmos?
 
-R: Tempo e consumo de memória, complexidade de tempo e de espaço
+**R:** Tempo e consumo de memória, complexidade de tempo e de espaço
 
 ### **2 Problema**
 Por que a medida de tempo em segundos não representa qualificadamente o tempo de execução de um algoritmo?
@@ -106,17 +106,17 @@ Qual é o processo da análise assintótica? Crie um exemplo.
 ### **17 Problema** 
 O que é a notação assintótica?
 
-**R:**
+**R:** Prever o que o algoritmo irá precisar
 
 ### **18 Problema**
 O que é a notação O-Grande ou Big-Oh?
 
-**R:**
+**R:**O que descreve o comportamento limitante de uma função quando o argumento tende a um valor especifico ou para o infinito.
 
 ### **19 Problema**
 Qual é a definição formal da notação O-Grande?
 
-**R:**
+**R:**Ela diz que uma função é menor que ou igual a outra função
 
 ### **20 Problema** 
 Crie um gráfico explicando a notação O-grande. Utilize f(n) = 2n + 4. Qual é um valor possível para n0?
@@ -126,12 +126,12 @@ Crie um gráfico explicando a notação O-grande. Utilize f(n) = 2n + 4. Qual é
 ### **21 Problema**
 O que é a notação o-pequeno ou Little-Oh?
 
-**R:**
+**R:**É o que diz que uma função é menor que a outra função g(n)
 
 ### **22 Problema**
 Qual é a definição formal da notação O-pequeno?
 
-**R:**
+**R:**Onde R+ é o conjunto dos reais não negativos.
 
 ### **23 Problema**
 Crie um gráfico explicando a notação o-pequeno.
